@@ -44,6 +44,7 @@ Lin and Listentowind - chinese translation
 Project tRu - russian translation
 Taco - polish translation
 Sea Noodle - italian translation
+Pongleon - portuguese translation
 Henrykado - old brazilian portuguese translation
 ppiece of cat - old russian translation
 TheBrutalSkull ^-^ - old french translation
